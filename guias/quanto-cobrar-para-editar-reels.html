@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quanto cobrar para editar Reels: calculadora grátis</title>
+<meta name="description" content="Calcule o preço mínimo de um Reel com o seu tempo, seus custos e a taxa da plataforma. Conta explicada passo a passo.">
+<link rel="canonical" href="https://camillyvitoris.github.io/cvsm-studio-site/guias/quanto-cobrar-para-editar-reels.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="CVSM Studio">
+<meta property="og:title" content="Quanto cobrar para editar Reels: calculadora grátis">
+<meta property="og:description" content="Calcule o preço mínimo de um Reel com o seu tempo, seus custos e a taxa da plataforma. Conta explicada passo a passo.">
+<meta property="og:url" content="https://camillyvitoris.github.io/cvsm-studio-site/guias/quanto-cobrar-para-editar-reels.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Quanto cobrar para editar Reels: calculadora grátis", "description": "Calcule o preço mínimo de um Reel com o seu tempo, seus custos e a taxa da plataforma. Conta explicada passo a passo.", "inLanguage": "pt-BR", "datePublished": "2026-12-25", "author": {"@type": "Organization", "name": "CVSM Studio"}, "mainEntityOfPage": "https://camillyvitoris.github.io/cvsm-studio-site/guias/quanto-cobrar-para-editar-reels.html"}</script>
+<link rel="stylesheet" href="guia.css">
+</head>
+<body>
+<nav><a href="../">CVSM Studio</a> · <a href="../blog.html">Dicas gratuitas</a></nav>
+<main>
+<h1>Quanto cobrar para editar Reels</h1>
+<p class="abre">Copiar o preço de outra pessoa não funciona, porque o tempo e as contas dela não são os seus. Ache primeiro o seu preço mínimo e só depois compare com o mercado.</p>
+<div class="conta">
+<div class="campos">
+<label>Quanto você quer ganhar por mês (R$)<input id="meta" type="number" min="0" step="50" value="3000" inputmode="decimal"></label>
+<label>Custos por mês: programas, internet, energia (R$)<input id="custos" type="number" min="0" step="10" value="0" inputmode="decimal"></label>
+<label>Horas por semana que sobram para editar<input id="horas" type="number" min="1" step="1" value="20" inputmode="decimal"></label>
+<label>Horas por Reel, contando a revisão<input id="reel" type="number" min="0.25" step="0.25" value="3" inputmode="decimal"></label>
+<label>Taxa da plataforma ou do pagamento (%)<input id="taxa" type="number" min="0" max="90" step="1" value="10" inputmode="decimal"></label>
+</div>
+<output id="saida" for="meta custos horas reel taxa" aria-live="polite">Preço mínimo por Reel <strong>R$&nbsp;115,47</strong> Sua hora custa R$&nbsp;34,64. Com essas horas, dá para fazer até 28 Reels por mês.</output>
+</div>
+<p>Os números que já aparecem são só um exemplo. Troque pelos seus.</p>
+<h2>Como a conta é feita</h2>
+<ol>
+<li>Some o que você quer ganhar com os custos do mês. No exemplo, R$&nbsp;3.000.</li>
+<li>Divida pelas horas de edição do mês. Um mês tem cerca de 4,33 semanas, então 20 horas por semana dão 86,6 horas. A hora fica em R$&nbsp;34,64.</li>
+<li>Multiplique pelas horas de um Reel. Três horas dão R$&nbsp;103,93.</li>
+<li>Divida por 0,90 se a plataforma fica com 10%. O preço sobe para R$&nbsp;115,47, e você recebe os R$&nbsp;103,93 inteiros.</li>
+</ol>
+<p>Somar 10% em cima dá errado: R$&nbsp;103,93 mais 10% são R$&nbsp;114,32, e a plataforma tira 10% desse total. Você ficaria com R$&nbsp;102,89.</p>
+<h2>O que costuma ficar de fora</h2>
+<ul>
+<li>O tempo de baixar o material, assistir a tudo e escolher os trechos.</li>
+<li>As mensagens com o cliente.</li>
+<li>A segunda e a terceira revisão. Diga na proposta quantas estão incluídas.</li>
+<li>Os impostos e a sua reserva para meses fracos. Um contador pode dizer quanto separar no seu caso.</li>
+</ul>
+<h2>Preço de pacote mensal</h2>
+<p>Só dê desconto se o pacote economizar tempo de verdade, como um modelo de legenda que serve para todos os vídeos. Se cada Reel leva 3 horas sozinho e 2 horas e meia no pacote, calcule o pacote com 2 horas e meia. Assim o desconto sai do tempo que você ganhou, e não do seu bolso.</p>
+<h2>E se o cliente achar caro?</h2>
+<p>Em vez de baixar o preço, tire alguma coisa: um Reel mais curto, uma revisão a menos ou sem capa. O preço mínimo é o limite. Abaixo dele, você ganha menos do que planejou.</p>
+<div class="oferta"><h3>Quer o material completo?</h3>
+<p>O “Guia de Precificação para Serviços Digitais” tem a regra de cálculo, exemplos e um texto pronto para avisar o cliente do reajuste. Custa R$&nbsp;24,90, pagamento único.</p>
+<p><a class="btn" href="https://pay.kiwify.com.br/Vdr8og9">Comprar o guia</a></p>
+<p>Vai mandar um orçamento? Tem também o <a href="https://pay.kiwify.com.br/OXxA2mu">Modelo de Proposta Comercial, por R$&nbsp;14,90</a>.</p></div>
+<script>
+const campo=i=>Math.max(0,parseFloat(document.getElementById(i).value)||0);
+const reais=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+function calcular(){
+  const horas=campo('horas')*4.33,reel=campo('reel'),taxa=campo('taxa')/100,s=document.getElementById('saida');
+  if(!horas||!reel||taxa>=1){s.textContent='Preencha as horas com um número maior que zero e a taxa abaixo de 100%.';return}
+  const hora=(campo('meta')+campo('custos'))/horas,b=document.createElement('strong');
+  b.textContent=reais(hora*reel/(1-taxa));
+  s.replaceChildren('Preço mínimo por Reel ',b,' Sua hora custa '+reais(hora)+'. Com essas horas, dá para fazer até '+Math.floor(horas/reel)+' Reels por mês.');
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calcular));calcular();
+</script>
+<p class="fim"><a href="../blog.html">Ver outras dicas gratuitas</a></p>
+</main>
+</body>
+</html>
